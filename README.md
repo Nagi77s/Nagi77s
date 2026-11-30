@@ -1,7 +1,6 @@
 # Ferdinando Giordano
 
-I write systems software in C with a focus on applied cryptography and
-security tooling.
+Cybersecurity and Artificial Intelligence student in Milan, film lover & philosophy nerd. Directed 2 indie shorts.
 
 **Currently building [ianus](https://github.com/Nagi77s/Ianus)**: a
 zero-dependency C99 scanner that finds quantum-vulnerable cryptography in
